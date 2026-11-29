@@ -26,8 +26,8 @@ tweepy>=4.14.0
 # Storage & async
 aiosqlite>=0.20.0
 
-# Knowledge management (Obsidian)
-py-obsidianmd>=0.3.0
+# Knowledge management (Obsidian) — optional; digest.py skips the export if unavailable
+py-obsidianmd>=0.1.7
 
 # Utilities
 python-dotenv>=1.0.0

@@ -361,8 +361,8 @@ def write_obsidian_notes(signals: list[InvestorSignal], week: str) -> None:
     try:
         import obsidianmd as omd
         vault = omd.Vault(VAULT_PATH)
-    except ImportError:
-        log.warning("py-obsidianmd not installed — skipping Obsidian write")
+    except (ImportError, AttributeError):
+        log.warning("py-obsidianmd unavailable or incompatible — skipping Obsidian write")
         return
 
     today = date.today().isoformat()
